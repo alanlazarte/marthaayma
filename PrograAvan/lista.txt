@@ -1,0 +1,7 @@
+juan 25 60 30
+ana 65 27 80
+pedro 56 70 34
+maria 70 45 80
+luis 57 79 69
+jorge 87 89 23
+juana 100 100 90
